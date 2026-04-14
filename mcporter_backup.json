@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "xiaohongshu-mcp": {
+      "baseUrl": "http://localhost:18060/mcp"
+    },
+    "myyule-login": {
+      "command": "/Users/li_liang/myyule_openclaw_mcp/myyule-login-mcp/dist/myyule-login-mcp"
+    },
+    "myyule-publish": {
+      "command": "/Users/li_liang/myyule_openclaw_mcp/myyule-publish-mcp/dist/myyule-publish-mcp"
+    }
+  },
+  "imports": []
+}
